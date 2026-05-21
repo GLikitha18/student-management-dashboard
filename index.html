@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Student Management Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="dashboard">
+
+            <!-- LIVE STATUS -->
+
+            <div class="live-status">
+
+                <span class="dot"></span>
+
+                Dashboard Active
+
+            </div>
+
+            <!-- HEADING -->
+
+            <h1>Student Management Dashboard</h1>
+
+            <!-- FORM SECTION -->
+
+            <div class="form-section">
+
+                <input
+                    type="text"
+                    id="student-name"
+                    placeholder="Enter student name">
+
+                <input
+                    type="text"
+                    id="student-course"
+                    placeholder="Enter course">
+
+                <input
+                    type="number"
+                    id="student-id"
+                    placeholder="Enter student ID">
+
+                <button id="add-btn">
+
+                    Add Student
+
+                </button>
+
+            </div>
+
+            <!-- SEARCH -->
+
+            <div class="search-section">
+
+                <input
+                    type="text"
+                    id="search-input"
+                    placeholder="Search student by name">
+
+            </div>
+
+            <!-- TABLE -->
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>Name</th>
+
+                        <th>Course</th>
+
+                        <th>ID</th>
+
+                        <th>Actions</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody id="student-list">
+
+    <tr id="empty-row">
+
+        <td colspan="4">
+
+            No students added yet
+
+        </td>
+
+    </tr>
+
+</tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
